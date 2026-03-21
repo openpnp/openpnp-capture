@@ -126,7 +126,7 @@ jobs:
           mkdir build
           mkdir deploy
           cd build
-          cmake -DCMAKE_BUILD_TYPE=Release cmake ..
+          cmake -DCMAKE_BUILD_TYPE=Release ..
           make
           cd ..
           cp build/linux/tests/openpnp-capture-test deploy/openpnp-capture-test-${{ env.os }}-${{ env.arch }}
@@ -162,7 +162,7 @@ jobs:
           mkdir build
           mkdir deploy
           cd build
-          cmake -DCMAKE_BUILD_TYPE=Release cmake ..
+          cmake -DCMAKE_BUILD_TYPE=Release ..
           make
           cd ..
           cp build/linux/tests/openpnp-capture-test deploy/openpnp-capture-test-${{ env.os }}-${{ env.arch }}
